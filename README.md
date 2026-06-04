@@ -4,9 +4,9 @@
 
 I build responsive full-stack web applications using React.js, Next.js, Node.js, Express.js, and MongoDB.
 
-🌐 Portfolio: https://harshits0210.vercel.app
-💼 LinkedIn: https://linkedin.com/in/harshitsharma0210
-📧 Email: harshits0210@gmail.com
+- 🌐 Portfolio: https://harshits0210.vercel.app
+- 💼 LinkedIn: https://linkedin.com/in/harshitsharma0210
+- 📧 Email: harshits0210@gmail.com
 ---
 
 ## 🔧 Tech Stack
