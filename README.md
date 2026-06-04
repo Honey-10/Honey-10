@@ -1,34 +1,64 @@
-# Hi 👋, I'm Harshit
+# Hi 👋, I'm Harshit Sharma
 
-🚀 MERN Stack Developer  
-💻 Building full-stack web applications using modern technologies  
-🌱 Currently improving backend architecture & system design  
+🚀 MERN Stack Developer
 
+I build responsive full-stack web applications using React.js, Next.js, Node.js, Express.js, and MongoDB.
+
+🌐 Portfolio: https://harshits0210.vercel.app
+💼 LinkedIn: https://linkedin.com/in/harshitsharma0210
+📧 Email: harshits0210@gmail.com
 ---
 
 ## 🔧 Tech Stack
-- Frontend: React.js, HTML, CSS, JavaScript  
-- Backend: Node.js, Express.js  
-- Database: MongoDB  
-- Tools: Git, GitHub, VS Code  
+
+### Frontend
+
+React.js • Next.js • JavaScript • Tailwind CSS • HTML5 • CSS3
+
+### Backend
+
+Node.js • Express.js • REST APIs • JWT Authentication
+
+### Database
+
+MongoDB • Mongoose • SQL
+
+### Tools
+
+Git • GitHub • VS Code • Vercel • Render
 
 ---
 
-## 📌 Featured Project
-### 📰 NKTV News Web App
-🔗 Live Demo: https://nktv-news.vercel.app/  
-💻 GitHub Repo: https://github.com/Honey-10/nktv-news  
+## 🚀 Featured Projects
 
-✔ Real-time news updates  
-✔ Responsive UI  
-✔ Category-based filtering  
+### 📰 NKTV News
 
----
+🔗 Live Demo: https://nktv-news.vercel.app/
 
-## 📫 Contact Me
-- 📧 Email: harshits0210@gmail.com  
-- 🌐 GitHub: https://github.com/Honey-10  
+✔ Production-ready MERN news platform
+✔ Admin authentication & role-based access
+✔ Cloudinary integration for media management
+✔ Responsive modern UI
 
 ---
 
-⭐ *Passionate about building scalable and user-friendly applications*
+### 🌐 Personal Developer Portfolio
+
+🔗 Live Demo: https://harshits0210.vercel.app
+
+✔ Built using Next.js, Tailwind CSS & Framer Motion
+✔ Responsive design with modern animations
+✔ Showcases projects, skills and experience
+
+---
+
+## 📫 Connect With Me
+
+* 📧 Email: harshits0210@gmail.com
+* 🌐 GitHub: https://github.com/Honey-10
+* 💼 LinkedIn: https://linkedin.com/in/harshitsharma0210
+* 🌐 Portfolio: https://harshits0210.vercel.app
+
+---
+
+⭐ Passionate about building scalable, user-friendly, and real-world web applications.
